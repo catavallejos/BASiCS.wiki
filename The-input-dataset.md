@@ -1,5 +1,3 @@
-# The input dataset
-
 The input dataset for BASiCS must be stored as an `SummarizedExperiment` object (see `r Biocpkg("SummarizedExperiment")` package). 
 
 The `newBASiCS_Data` function can be used to create the required `SummarizedExperiment` object based on the following information:
