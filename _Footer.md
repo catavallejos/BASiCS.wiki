@@ -1,1 +1,1 @@
-BASiCS
+References: Vallejos et al (2015) PLoS Computational Biology; Vallejos et al (2016) Genome Biology
