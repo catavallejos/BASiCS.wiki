@@ -9,3 +9,4 @@ Summary of what's new to be described here:
 - SummarizedExperiment data class
 - Storage as Rds files
 - New EFDR control for HVG/LVG detection
+- LFC threshold in log2 scale
