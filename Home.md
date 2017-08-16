@@ -12,7 +12,7 @@ As part of the [Bioconductor](https://bioconductor.org) submission of BASiCS, se
 
 - **HVG/LVG detection**. A new rule has been implemented to choose a posterior probability threshold. This is defined by setting the EFDR to a user-defined value.
 
-- **Differential tests**. Several changes have been implemented in the `BASiCS_TestDE` function (which replaces the `BASiCS_D_TestDE`:
+- **Differential tests**. Several changes have been implemented in the `BASiCS_TestDE` function (this replaces `BASiCS_D_TestDE`):
   * Log-fold changes are now defined in a log2 scale.
   * Enhanced plots are provided to summarise the offset effect and the results of the differential test.
   * Separate tables are provided to summarise the results of the differential mean and over-dispersion tests.
