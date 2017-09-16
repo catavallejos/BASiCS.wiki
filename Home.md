@@ -1,7 +1,5 @@
 Welcome to the BASiCS wiki!
 
-**WARNING: Page under development in preparation for Bioconductor submission. The documentation included in this Wiki relates to the 'BioC' branch of the repository, which is still under development. Please ignore this page until this warning has been removed** 
-
 This wiki provides documentation that complements the BASiCS vignette. Subpages provide easily accessible information regarding particular features of the BASiCS library. Please contact us if you find any issues or have any suggestions. 
 
 As part of the [Bioconductor](https://bioconductor.org) submission of BASiCS, several functions have changed with respect to our original release. We aimed to minimise these changes, implementing only those that improve the functionality of the library. A summary of the main changes is provided below:
