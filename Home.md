@@ -7,10 +7,10 @@ Prior to the [Bioconductor](https://bioconductor.org) release of [BASiCS](https:
 - **Data class**. The `BASiCS_Data` class has been removed and replaced by the [SingleCellExperiment](https://bioconductor.org/packages/devel/bioc/html/SingleCellExperiment.html) class. This provides easier interaction with other Bioconductor packages that are based on this newly created data class. 
 
 - **`BASiCS_Chain` and `BASiCS_Summary` classes**. The definition of these classes has been updated to allow more flexibility and accommodate ongoing extensions. All parameters are now stored as a list into a single `parameters` slot. 
-  * **If you used `BASiCS` before its release in Bioconductor**: the `BASiCS_LoadChain` function has been updated to convert old `BASiCS_Chain` object to be compatible with the new class definition. Use `StoreUpdatedChain = TRUE` to store the updated `BASiCS_Chain` object as a single `.Rds` (this overwrites the original input `.Rds` file). 
+  * **If you used [BASiCS](https://bioconductor.org/packages/BASiCS) before its release in Bioconductor**: the `BASiCS_LoadChain` function has been updated to convert old `BASiCS_Chain` object to be compatible with the new class definition. Use `StoreUpdatedChain = TRUE` to store the updated `BASiCS_Chain` object as a single `.Rds` (this overwrites the original input `.Rds` file). 
 
 - **MCMC chain storage**. If requested, the output of the `BASiCS_MCMC` function is now stored as a single `.Rds` file (as opposed to multiple `.txt` files). 
-  * **If you used `BASiCS` before its release in Bioconductor**: the `BASiCS_LoadChain` function has been updated to be compatible with both storage formats. Use `StoreUpdatedChain = TRUE` to store the `BASiCS_Chain` object as a single `.Rds`. 
+  * **If you used [BASiCS](https://bioconductor.org/packages/BASiCS) before its release in Bioconductor**: the `BASiCS_LoadChain` function has been updated to be compatible with both storage formats. Use `StoreUpdatedChain = TRUE` to store the `BASiCS_Chain` object as a single `.Rds`. 
 
 - **HVG/LVG detection**. A new rule has been implemented to choose a posterior probability threshold. This is defined by setting the EFDR to a user-defined value.
 
