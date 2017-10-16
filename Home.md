@@ -1,8 +1,8 @@
 Welcome to the BASiCS wiki!
 
-This wiki provides documentation that complements the BASiCS vignette. Subpages provide easily accessible information regarding particular features of the BASiCS library. Please contact us if you find any issues or have any suggestions. 
+This wiki provides documentation that complements the BASiCS vignette. Subpages provide easily accessible information regarding particular features of the [BASiCS](https://bioconductor.org/packages/BASiCS) package. Please contact us if you find any issues or have any suggestions. 
 
-As part of the [Bioconductor](https://bioconductor.org) submission of BASiCS, several functions have changed with respect to our original release. We aimed to minimise these changes, implementing only those that improve the functionality of the library. A summary of the main changes is provided below:
+Prior to the [Bioconductor](https://bioconductor.org) release of [BASiCS](https://bioconductor.org/packages/BASiCS), several functions have changed with respect to our original release. We aimed to minimise these changes, implementing only those that improve the functionality of the library. A summary of the main changes is provided below:
 
 - **Data class**. The `BASiCS_Data` class has been removed and replaced by the [SingleCellExperiment](https://bioconductor.org/packages/devel/bioc/html/SingleCellExperiment.html) class. This provides easier interaction with other Bioconductor packages that are based on this newly created data class. 
 
