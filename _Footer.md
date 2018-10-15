@@ -1,1 +1,1 @@
-References: Vallejos et al (2015) PLoS Computational Biology; Vallejos et al (2016) Genome Biology
+References: Vallejos et al (2015) PLoS Computational Biology; Vallejos et al (2016) Genome Biology; Eling et al (2018) Cell Systems
