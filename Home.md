@@ -1,4 +1,4 @@
-:bangbang: :bangbang: **THIS WIKI IS NO LONGER MAINTAINED - PLEASE REFER TO THE VIGNETTE INSTEAD** :bangbang: :bangbang:
+:bangbang: **THIS WIKI IS NO LONGER MAINTAINED - PLEASE REFER TO THE VIGNETTE INSTEAD** :bangbang:
 
 Welcome to the BASiCS wiki!
 
