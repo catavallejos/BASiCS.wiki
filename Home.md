@@ -1,3 +1,5 @@
+:bangbang: :bangbang: **THIS WIKI IS NO LONGER MAINTAINED - PLEASE REFER TO THE VIGNETTE INSTEAD** :bangbang: :bangbang:
+
 Welcome to the BASiCS wiki!
 
 This wiki provides documentation that complements the BASiCS vignette. Subpages provide easily accessible information regarding particular features of the [BASiCS](https://bioconductor.org/packages/BASiCS) package. Please contact us if you find any issues or have any suggestions. 
